@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bright Path Curriculum Box – All About Me</title>
+  <meta name="description" content="A playful preschool activity kit that builds early learning skills through creativity, imagination, and self-expression. Shop the Bright Path Curriculum Box." />
+
+  <!-- Open Graph --><meta property="og:title" content="Bright Path Curriculum Box – All About Me" />
+  <meta property="og:description" content="Fun, teacher-crafted preschool activities for ages 3–5. Art, math, literacy, and STEM—plus a printable certificate!" />
+  <meta property="og:type" content="product" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1511689660979-10d2b1aada49?q=80&w=1400&auto=format&fit=crop" />
+
+  <!-- Fonts --><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --navy:#023047;
+      --teal:#219EBC;
+      --sky:#8ECAE6;
+      --gold:#FFB703;
+      --orange:#FB8500;
+      --cream:#FFFCF7;
+      --ink:#25313B;
+      --radius:14px;
+      --shadow:0 8px 24px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html { scroll-behavior: smooth; }
+    body{
+      margin:0; font-family:Nunito, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--ink); background:linear-gradient(180deg, #FFFFFF 0%, var(--cream) 100%);
+    }
+    img{max-width:100%; display:block}
+    a{color:var(--teal); text-decoration:none}
+    .container{max-width:1080px; margin:0 auto; padding:0 20px}
+    .btn{
+      display:inline-block; background:var(--teal); color:#fff; padding:12px 18px; border-radius:999px; font-weight:700;
+      box-shadow:var(--shadow); transition:.2s transform ease;
+      cursor: pointer; border: none;
+    }
+    .btn:hover{transform:translateY(-1px); background:#1b8caf}
+    .btn-outline{background:#fff; color:var(--teal); border:2px solid var(--teal)}
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(160%) blur(6px);
+      background:rgba(255,255,255,.8); border-bottom:1px solid rgba(0,0,0,.06)
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between; padding:14px 0;
+    }
+    .nav-links { display: flex; align-items: center; }
+    .brand{display:flex; align-items:center; gap:10px}
+    .brand-logo{
+      width:38px; height:38px; border-radius:10px; background:conic-gradient(from 240deg, var(--gold), var(--orange), var(--teal));
+      box-shadow:var(--shadow)
+    }
+    .brand h1{font-size:18px; margin:0; color:var(--navy)}
+    .nav a{font-weight:700; margin-left:18px}
+    .hero{
+      position: relative;
+      padding: 60px 0;
+      background-image: url('https://i.postimg.cc/Gpr77FZ5/bright-3.jpg');
+      background-size: cover;
+      background-position: center center; /* Default center-center */
+      background-attachment: fixed; /* Parallax effect */
+      color: #fff;
+    }
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(2, 48, 71, 0.6); /* Dark overlay for text readability */
+        z-index: 1;
+    }
+    .hero-grid{
+        position: relative;
+        z-index: 2;
+        display:grid; 
+        grid-template-columns:1.1fr .9fr; 
+        gap:32px; 
+        align-items:center
+    }
+    .hero h2, .hero .lead {
+        color: #fff;
+    }
+    .badge{display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.9); border:2px dashed var(--gold); color:#7A5B00; padding:8px 12px; border-radius:999px; font-weight:700}
+    h2{font-size:34px; margin:10px 0 8px; color:var(--navy)}
+    h3{ color: var(--navy); }
+    p.lead{font-size:18px; color:#3c4a55; margin:0 0 18px}
+    .pillbar{display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 24px}
+    .pill{background:rgba(255,255,255,0.9); color: var(--navy); border:1px solid rgba(0,0,0,.06); padding:8px 12px; border-radius:999px; font-weight:700}
+    .card{
+      background:#fff; border-radius:var(--radius); box-shadow:var(--shadow); padding:22px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 30px rgba(0,0,0,.12);
+    }
+    .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .grid-2{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+    .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
+    section{padding:36px 0}
+    .section-title{display:flex; align-items:center; gap:10px; margin-bottom:12px}
+    .section-title .dot{width:12px; height:12px; background:var(--gold); border-radius:50%}
+    ul.checks{list-style:none; padding-left:0; margin:0}
+    ul.checks li{margin:8px 0; padding-left:26px; position:relative}
+    ul.checks li::before{content:"✅"; position:absolute; left:0}
+    .activity{border:2px solid rgba(0,0,0,.05); border-radius:16px; overflow:hidden; background:#fff; margin-top: 16px;}
+    .activity summary{
+      list-style:none; cursor:pointer; padding:16px 18px; font-weight:800; font-size:18px; background:#F8FCFF; display:flex; align-items:center; gap:10px;
+      position: relative;
+    }
+    .activity summary::-webkit-details-marker{display:none}
+    .activity summary::after {
+        content: '+';
+        position: absolute;
+        right: 20px;
+        font-size: 24px;
+        font-weight: 400;
+        transition: transform 0.2s ease;
+        color: var(--teal);
+    }
+    .activity[open] summary {
+        background-color: #f0f8ff;
+    }
+    .activity[open] summary::after {
+        transform: rotate(45deg);
+    }
+    .activity .inner{padding:8px 18px 18px}
+    .tag{display:inline-block; background:rgba(2,48,71,.06); color:var(--navy); padding:6px 10px; border-radius:999px; font-weight:700; font-size:13px; margin:4px 6px 0 0}
+    .buy{
+      background:linear-gradient(180deg, #FFF7E6, #FFFFFF); border:2px solid rgba(0,0,0,.06)
+    }
+    .price{font-size:34px; font-weight:800; color:var(--navy)}
+    .faq details{background:#fff; border:1px solid rgba(0,0,0,.08); border-radius:12px; padding:10px 14px}
+    .faq details+details{margin-top:10px}
+    footer{padding:28px 0 40px; color:#556}
+    .note{font-size:14px; color:#667}
+    .stars { color: var(--gold); margin-bottom: 6px; font-size: 18px; }
+    
+    .benefit-card { text-align: center; }
+    .benefit-card .icon { 
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        background: var(--cream);
+        border: 2px solid var(--gold);
+        border-radius: 50%;
+        margin-bottom: 10px;
+    }
+    .benefit-card .icon svg { width: 32px; height: 32px; color: var(--orange); }
+
+    .video-container {
+        position: relative;
+        cursor: pointer;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+    }
+    .video-container .play-button {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80px;
+        height: 80px;
+        background: rgba(255,255,255,0.9);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.2s ease;
+    }
+    .video-container:hover .play-button { transform: translate(-50%, -50%) scale(1.1); }
+    .video-container .play-button svg { width: 40px; height: 40px; color: var(--teal); margin-left: 5px;}
+
+    .social-proof { text-align: center; }
+    .social-proof .logos { display: flex; justify-content: center; align-items: center; gap: 40px; flex-wrap: wrap; margin-top: 20px;}
+    .social-proof .logos img { height: 30px; filter: grayscale(100%); opacity: 0.7; }
+    
+    .floating-buy-btn {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        z-index: 999;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        transition: transform 0.2s ease;
+    }
+    .floating-buy-btn:hover {
+        transform: scale(1.05);
+    }
+    
+    .scroll-animate {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .scroll-animate.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .scroll-animate-left {
+        opacity: 0;
+        transform: translateX(-30px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .scroll-animate-left.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .scroll-animate-right {
+        opacity: 0;
+        transform: translateX(30px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .scroll-animate-right.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    /* --- Gemini API Feature Styles --- */
+    #gemini-features { background: var(--cream); }
+    .gemini-card {
+        background: #fff;
+        border: 2px dashed var(--sky);
+        padding: 24px;
+        border-radius: var(--radius);
+        margin-top: 20px;
+    }
+    .gemini-card h4 { margin-top: 0; font-size: 20px; color: var(--navy); }
+    .gemini-input-group { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 15px; }
+    .gemini-input-group label { font-weight: 700; }
+    .gemini-input-group input[type="text"], .gemini-input-group input[type="checkbox"] {
+        margin-right: 5px;
+    }
+    .gemini-input-group .supply-item { display: flex; align-items: center; background: #f8f9fa; padding: 8px 12px; border-radius: 999px; }
+    .gemini-input {
+        flex: 1; min-width: 180px;
+        padding: 10px; border-radius: 10px; border: 1px solid rgba(0,0,0,.15);
+    }
+    .gemini-result {
+        background: #f8fcff;
+        border-left: 4px solid var(--gold);
+        padding: 15px;
+        border-radius: 8px;
+        margin-top: 15px;
+        min-height: 50px;
+        white-space: pre-wrap; /* Allows line breaks to be displayed */
+    }
+    .spinner {
+        border: 4px solid rgba(0,0,0,0.1);
+        border-left-color: var(--teal);
+        border-radius: 50%;
+        width: 24px;
+        height: 24px;
+        animation: spin 1s linear infinite;
+        display: none; /* Hidden by default */
+        margin: 10px auto;
+    }
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+
+
+    .hamburger-menu { display: none; }
+    .mobile-nav { display: none; }
+
+    @media (max-width:900px){
+      h2 { font-size: 28px; }
+      .hero-grid, .grid-3, .grid-2, .grid-4 {grid-template-columns:1fr}
+      .nav .nav-links { display: none; }
+      .hero { padding-top: 24px; }
+
+      .hamburger-menu {
+        display: block;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 0;
+        z-index: 1001;
+      }
+      .hamburger-menu .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        background-color: var(--navy);
+        transition: all 0.3s ease-in-out;
+      }
+      .nav.menu-open .hamburger-menu .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+      .nav.menu-open .hamburger-menu .bar:nth-child(2) { opacity: 0; }
+      .nav.menu-open .hamburger-menu .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+      
+      .mobile-nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transform: translateY(-100%);
+        transition: transform 0.3s ease-in-out;
+      }
+      .nav.menu-open .mobile-nav {
+        transform: translateY(0);
+      }
+      .mobile-nav a {
+        display: block;
+        font-size: 24px;
+        color: var(--navy);
+        margin: 20px 0;
+        text-decoration: none;
+        font-weight: 800;
+      }
+    }
+    /* Specific safe zone adjustments for the hero background image */
+    @media (max-width: 768px) {
+        .hero {
+            background-position: center left 20%; /* Adjust for mobile to show more of the right side */
+        }
+    }
+    @media (max-width: 480px) {
+        .hero {
+            background-position: center left 30%; /* Further adjustment for smaller phones */
+        }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container nav" id="main-nav">
+      <a href="#" class="brand">
+        <div class="brand-logo" aria-hidden="true"></div>
+        <h1>Bright Path Curriculum</h1>
+      </a>
+      <div class="nav-links">
+        <a href="#activities">Activities</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#whats-inside">What’s Inside</a>
+      </div>
+      <button class="hamburger-menu" aria-label="Open navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+    <div class="mobile-nav">
+        <a href="#activities">Activities</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#whats-inside">What’s Inside</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#buy" class="btn">Buy the Box</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero-section">
+      <div class="container hero-grid">
+        <div class="scroll-animate-left">
+          <span class="badge">Ages 3–5 • All About Me</span>
+          <h2>Playful preschool learning—delivered in a box</h2>
+          <p class="lead">This mini-book guides you and your child through fun “All About Me” activities using everything inside your Bright Path Curriculum Box. Each activity builds early learning skills while helping your child celebrate who they are through creativity, imagination, and self-expression.</p>
+          <div class="pillbar">
+            <span class="pill">Creative Arts</span>
+            <span class="pill">Math & Shapes</span>
+            <span class="pill">Language & Literacy</span>
+            <span class="pill">STEM</span>
+          </div>
+          <p class="note" style="margin-top:12px; color: rgba(255,255,255,0.9);">Includes a printable “Good Job” certificate 🎉</p>
+        </div>
+        <div class="scroll-animate-right">
+          <div class="card">
+            <img src="https://i.postimg.cc/50rmVLRW/1000134016-1.jpg" alt="Preschool child painting a self-portrait" style="border-radius:12px" />
+            <p class="note" style="margin-top:10px">Photo for demo. Replace with your kit photo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits">
+        <div class="container">
+          <div class="section-title scroll-animate"><span class="dot"></span><h3>Key Learning Benefits</h3></div>
+          <div class="grid-4">
+            <div class="card benefit-card scroll-animate">
+                <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><line x1="10" y1="9" x2="8" y2="9"></line></svg></div>
+                <strong>Early Literacy</strong><p class="note">Build comprehension and language skills.</p>
+            </div>
+            <div class="card benefit-card scroll-animate" style="transition-delay: 100ms;">
+                <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2"></path><path d="m17 11 2-2-2-2"></path><rect x="3" y="13" width="18" height="8" rx="2" ry="2"></rect></svg></div>
+                <strong>Math Skills</strong><p class="note">Practice counting and shape recognition.</p>
+            </div>
+            <div class="card benefit-card scroll-animate" style="transition-delay: 200ms;">
+                <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l.34.22a2 2 0 0 0 1.32 0l.34-.22a2 2 0 0 1 2.64 0l.34.22a2 2 0 0 0 1.32 0l.34-.22a2 2 0 0 1 2.64 0l.34.22a2 2 0 0 0 1.32 0l.34-.22a2 2 0 0 1 2.64 0l-1.35 2.28a2 2 0 0 1-1.32 1.03l-.34.06a2 2 0 0 0-1.32 1.03l-.34.59a2 2 0 0 1-2.64.59l-.34-.22a2 2 0 0 0-2.64 0l-.34.22a2 2 0 0 1-2.64-.59l-.34-.59a2 2 0 0 0-1.32-1.03l-.34-.06a2 2 0 0 1-1.32-1.03L2.69 4.9a2 2 0 0 1 2.64 0l.34.22a2 2 0 0 0 1.32 0l.34-.22a2 2 0 0 1 2.64 0l.34.22a2 2 0 0 0 1.32 0z"></path><path d="M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path><path d="M12 13v8"></path><path d="M6 14a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-2z"></path></svg></div>
+                <strong>Creativity</strong><p class="note">Encourage self-expression through art.</p>
+            </div>
+            <div class="card benefit-card scroll-animate" style="transition-delay: 300ms;">
+                <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12.5c0-5.25-4.25-9.5-9.5-9.5S2.5 7.25 2.5 12.5"></path><path d="M12.5 21.5c5.25 0 9.5-4.25 9.5-9.5"></path><path d="M2.5 12.5h20"></path><path d="M12.5 2.5v20"></path></svg></div>
+                <strong>Fine Motor Skills</strong><p class="note">Develop hand-eye coordination.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section id="whats-inside">
+      <div class="container">
+        <div class="section-title scroll-animate"><span class="dot"></span><h3>What’s inside the Bright Path Curriculum Box</h3></div>
+        <div class="grid-3">
+          <div class="card scroll-animate-left"><strong>🎨 Art</strong><ul class="checks">
+            <li>Canvas</li><li>Paint & Paintbrushes</li><li>Mirror</li></ul></div>
+          <div class="card scroll-animate"><strong>🔢 Math</strong><ul class="checks">
+            <li>Worksheets: Numbers 1–10</li><li>Color & Shape Workbook</li><li>Crayons & Markers</li></ul></div>
+          <div class="card scroll-animate-right"><strong>📚 Literacy</strong><ul class="checks">
+            <li>Storybook</li><li>Construction Paper</li><li>Small Notebook</li></ul></div>
+          <div class="card scroll-animate-left"><strong>🧠 STEM</strong><ul class="checks">
+            <li>Body Shape Stencil</li><li>Two Skin Tone Cutouts</li><li>Gems & Pom-Poms</li><li>Glue</li></ul></div>
+          <div class="card scroll-animate"><strong>💡 Parent Tips</strong><ul class="checks">
+            <li>Encourage conversation</li><li>Celebrate effort</li><li>Display their work proudly</li></ul></div>
+          <div class="card scroll-animate-right"><strong>🎉 Certificate</strong><ul class="checks">
+            <li>Printable “Good Job” Certificate</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video-preview">
+        <div class="container">
+            <div class="section-title scroll-animate"><span class="dot"></span><h3>See it in Action!</h3></div>
+            <div id="video-player" class="video-container scroll-animate">
+                <img src="https://i.postimg.cc/cCNrb9VT/Bright.jpg" alt="Child happily engaged with the Bright Path activity kit">
+                <div class="play-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+      <div class="container">
+        <div class="section-title scroll-animate"><span class="dot"></span><h3>Activities included</h3></div>
+
+        <details class="activity scroll-animate-left" open>
+          <summary>🎨 Art Activity: My Self-Portrait</summary>
+          <div class="inner">
+            <p><strong>Supplies:</strong> Canvas • Paint & Paintbrushes • Mirror</p>
+            <ol>
+              <li>Look in the mirror and notice your eyes, hair, and smile.</li>
+              <li>Using your paint and brushes, paint a picture of yourself on the canvas.</li>
+              <li>Add your favorite colors or a fun design to the background.</li>
+              <li>When finished, show off your masterpiece—it’s uniquely you!</li>
+            </ol>
+            <div>
+              <span class="tag">Creative Arts</span>
+              <span class="tag">Self-Expression</span>
+              <span class="tag">Fine Motor Skills</span>
+              <span class="tag">Confidence</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="activity scroll-animate-right">
+          <summary>🔢 Math Activity: Numbers and Shapes</summary>
+          <div class="inner">
+            <p><strong>Supplies:</strong> Worksheets (1–10) • Color & Shape Workbook • Crayons/Markers</p>
+            <ol>
+              <li>Practice tracing and counting numbers 1–10 on your worksheet.</li>
+              <li>In your Color & Shape Workbook, color the shapes using your favorite colors.</li>
+              <li>Using your journal: draw shapes (circle, square, triangle) and write numbers 1–10.</li>
+              <li>Match colored dots to the correct quantity for each number.</li>
+            </ol>
+            <div>
+              <span class="tag">Number Recognition</span>
+              <span class="tag">Counting</span>
+              <span class="tag">Fine Motor Skills</span>
+              <span class="tag">Shapes</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="activity scroll-animate-left">
+          <summary>📚 Literacy Activity: Read Together</summary>
+          <div class="inner">
+            <p><strong>Supplies:</strong> Storybook • Small Notebook • Construction Paper</p>
+            <ol>
+              <li>Read the story aloud with your child.</li>
+              <li>Ask questions like: “What did you like about the story?” and “What was your favorite part?”</li>
+              <li>On construction paper, have your child draw their favorite part of the story.</li>
+            </ol>
+            <div>
+              <span class="tag">Listening</span>
+              <span class="tag">Comprehension</span>
+              <span class="tag">Language Development</span>
+              <span class="tag">Self-Expression</span>
+            </div>
+          </div>
+        </details>
+
+        <details class="activity scroll-animate-right">
+          <summary>🧠 STEM Activity: My Body Collage</summary>
+          <div class="inner">
+            <p><strong>Supplies:</strong> Body Shape Stencil • Skin Tone Cutouts • Gemstones & Pom-Poms • Glue</p>
+            <ol>
+              <li>Choose the body stencil that looks most like you.</li>
+              <li>Decorate it with gems and pom-poms to make it unique!</li>
+              <li>As your child works, ask them to point to different body parts as you call them out.</li>
+            </ol>
+            <div>
+              <span class="tag">Science</span>
+              <span class="tag">Body Awareness</span>
+              <span class="tag">Engineering</span>
+              <span class="tag">Creativity</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Gemini API Features Section -->
+    <section id="gemini-features">
+      <div class="container">
+        <div class="section-title scroll-animate"><span class="dot" style="background:var(--teal);"></span><h3>Beyond the Box ✨ AI-Powered Fun</h3></div>
+        <p class="lead scroll-animate" style="max-width: 800px;">Your curriculum box is just the beginning! Use our Gemini-powered tools to generate endless new activities and stories, sparking even more creativity.</p>
+        
+        <div class="grid-2">
+            <!-- Activity Generator -->
+            <div class="gemini-card scroll-animate-left">
+                <h4>✨ Activity Idea Generator</h4>
+                <p class="note">Select supplies from your box to create a brand-new activity!</p>
+                <div class="gemini-input-group" id="activity-supplies">
+                    <div class="supply-item"><input type="checkbox" id="supply-paint" value="Paint & brushes"><label for="supply-paint">Paint</label></div>
+                    <div class="supply-item"><input type="checkbox" id="supply-crayons" value="Crayons & markers"><label for="supply-crayons">Crayons</label></div>
+                    <div class="supply-item"><input type="checkbox" id="supply-paper" value="Construction paper"><label for="supply-paper">Paper</label></div>
+                    <div class="supply-item"><input type="checkbox" id="supply-poms" value="Pom-poms"><label for="supply-poms">Pom-Poms</label></div>
+                    <div class="supply-item"><input type="checkbox" id="supply-gems" value="Gemstones"><label for="supply-gems">Gems</label></div>
+                    <div class="supply-item"><input type="checkbox" id="supply-glue" value="Glue"><label for="supply-glue">Glue</label></div>
+                </div>
+                <button id="generate-activity-btn" class="btn">Get New Idea!</button>
+                <div class="spinner" id="activity-spinner"></div>
+                <div class="gemini-result" id="activity-result"></div>
+            </div>
+
+            <!-- Story Starter -->
+            <div class="gemini-card scroll-animate-right">
+                <h4>✨ Personalized Story Starter</h4>
+                <p class="note">Create a magical story opening for you and your child to finish together.</p>
+                <div class="gemini-input-group">
+                    <input type="text" id="story-name" class="gemini-input" placeholder="Child's Name (e.g., Lily)">
+                    <input type="text" id="story-topic" class="gemini-input" placeholder="A Favorite Thing (e.g., unicorns)">
+                </div>
+                <button id="generate-story-btn" class="btn">Write a Story!</button>
+                <div class="spinner" id="story-spinner"></div>
+                <div class="gemini-result" id="story-result"></div>
+                <div id="audio-output" style="display: none; margin-top: 15px;">
+                    <button id="read-aloud-btn" class="btn btn-outline">Read Our Story Aloud ✨</button>
+                    <div class="spinner" id="audio-spinner" style="margin: 10px 0 0;"></div>
+                    <audio id="audio-player" controls style="display: none; width: 100%; margin-top: 10px;"></audio>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy">
+      <div class="container">
+        <div class="grid-2 scroll-animate">
+          <div class="card buy">
+            <h3>Buy the Bright Path Box</h3>
+            <p class="lead">All supplies + a guided mini-book for 4 hands-on activities.</p>
+            <p class="price">$<span id="price-total">39.00</span> <span class="note">USD • One-time kit</span></p>
+            <div style="display:flex; gap:10px; align-items:center; margin:8px 0 14px">
+              <label for="qty"><strong>Quantity</strong></label>
+              <input id="qty" type="number" min="1" value="1" aria-label="Quantity" style="width:80px; padding:10px; border-radius:10px; border:1px solid rgba(0,0,0,.15)" />
+            </div>
+            <div style="display:flex; gap:12px; flex-wrap:wrap">
+              <a href="https://yourshop.com/products/bright-path" class="btn" aria-label="Buy now">Buy Now</a>
+              <a href="#faq" class="btn btn-outline">Questions?</a>
+            </div>
+            <p class="note" style="margin-top:10px">Ships in 2–4 business days. Free returns within 30 days.</p>
+          </div>
+          <div>
+            <img src="https://i.postimg.cc/50rmVLRW/1000134016-1.jpg" alt="Bright Path Curriculum box contents arranged on a table" style="border-radius:12px" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-title scroll-animate"><span class="dot"></span><h3>What parents say</h3></div>
+        <div class="grid-3">
+          <div class="card scroll-animate-left">
+            <div class="stars">★★★★★</div>
+            <strong>“Made learning feel like play.”</strong>
+            <p class="note" style="margin-top:4px;">My 4-year-old was so proud of her self-portrait! — Erin M.</p>
+          </div>
+          <div class="card scroll-animate">
+            <div class="stars">★★★★★</div>
+            <strong>“Clear, simple directions.”</strong>
+            <p class="note" style="margin-top:4px;">Every material we needed was in the box. — James K.</p>
+          </div>
+          <div class="card scroll-animate-right">
+            <div class="stars">★★★★★</div>
+            <strong>“Great for fine motor skills.”</strong>
+            <p class="note" style="margin-top:4px;">The math and art activities were a huge hit. — Priya S.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-proof">
+        <div class="container">
+            <h3 class="scroll-animate" style="font-weight:600; color:#556;">As seen on</h3>
+            <div class="logos scroll-animate">
+                <img src="https://placehold.co/150x40/f0f0f0/ccc?text=Parents" alt="Parents magazine logo">
+                <img src="https://placehold.co/150x40/f0f0f0/ccc?text=Fatherly" alt="Fatherly logo">
+                <img src="https://placehold.co/150x40/f0f0f0/ccc?text=TODAY" alt="Today Show logo">
+                <img src="https://placehold.co/150x40/f0f0f0/ccc?text=Romper" alt="Romper logo">
+            </div>
+        </div>
+    </section>
+
+    <section id="creator">
+      <div class="container">
+        <div class="grid-2 scroll-animate" style="align-items:center; background:#fff; padding:32px; border-radius:var(--radius); box-shadow:var(--shadow);">
+          <div class="scroll-animate-left">
+            <img src="https://i.postimg.cc/2y34CXH8/bright-2.jpg" alt="A child engaged in a creative activity from the Bright Path box" style="border-radius:12px;" />
+          </div>
+          <div class="scroll-animate-right">
+            <div class="section-title"><span class="dot" style="background:var(--sky);"></span><h3>A note from the creator</h3></div>
+            <p>Hi, I'm Sarah, a preschool teacher with 12 years of experience. I created Bright Path because I believe that hands-on, play-based learning is the key to unlocking a child's potential. Every activity in this box is designed to be fun, engaging, and secretly educational. I hope your family loves it as much as I loved creating it!</p>
+            <p><strong>— Sarah Chen, Founder</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <div class="container">
+        <div class="section-title scroll-animate"><span class="dot"></span><h3>Frequently Asked Questions</h3></div>
+        <details class="scroll-animate-left">
+          <summary>What ages is this for?</summary>
+          <div class="inner"><p>Designed for preschoolers ages 3–5. Activities can be adapted for younger/older children with guidance.</p></div>
+        </details>
+        <details class="scroll-animate-right">
+          <summary>Do I need extra supplies?</summary>
+          <div class="inner"><p>Nope! Everything listed is included in the box.</p></div>
+        </details>
+        <details class="scroll-animate-left">
+          <summary>Is there a subscription?</summary>
+          <div class="inner"><p>This “All About Me” box is a one-time kit. Subscriptions are coming soon.</p></div>
+        </details>
+        <details class="scroll-animate-right">
+          <summary>Do you include a certificate?</summary>
+          <div class="inner"><p>Yes! A link to a printable “Good Job” Certificate is included when your child completes the box. You can see a preview below!</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="certificate">
+      <div class="container scroll-animate" style="text-align:center;">
+        <div class="section-title" style="justify-content:center;"><span class="dot"></span><h3>Celebrate Their Achievement!</h3></div>
+        <p class="lead" style="max-width:700px; margin: 0 auto 20px auto;">When your little one completes the activities, celebrate their hard work with this printable "Good Job" certificate. It's the perfect way to build confidence and make learning feel rewarding.</p>
+        <div class="card">
+            <img src="https://placehold.co/800x600/FFF7E6/7A5B00?text=Certificate+Preview" alt="A preview of the printable Good Job certificate" style="border: 2px dashed var(--gold); border-radius:12px; padding:10px;">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#buy" class="btn floating-buy-btn">Buy Now</a>
+
+  <footer>
+    <div class="container grid-3">
+      <div>
+        <strong>Bright Path Curriculum</strong>
+        <p class="note">Play-based learning kits for preschoolers.</p>
+      </div>
+      <div>
+        <p><strong>Contact</strong><br />
+        <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a><br />
+        <a href="tel:123-456-7890">123-456-7890</a></p>
+      </div>
+      <div>
+        <p><strong>Resources</strong><br />
+        <a href="#activities">Activity Guide</a> • <a href="#buy">Buy the Box</a></p>
+      </div>
+    </div>
+    <div class="container" style="margin-top:14px; text-align: center;">
+      <p class="note">© <span id="y"></span> Bright Path Curriculum. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org/",
+    "@type":"Product",
+    "name":"Bright Path Curriculum Box – All About Me",
+    "description":"A preschool activity kit with art, math, literacy, and STEM—plus a printable certificate.",
+    "brand":{"@type":"Brand","name":"Bright Path"},
+    "image":["https://yourdomain.com/box.jpg"],
+    "offers":{
+      "@type":"Offer",
+      "price":"39.00",
+      "priceCurrency":"USD",
+      "availability":"https://schema.org/InStock",
+      "url":"https://yourshop.com/products/bright-path"
+    }
+  }
+  </script>
+
+  <script>
+    // --- Set the current year in the footer ---
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // --- Price calculator ---
+    const qtyInput = document.getElementById('qty');
+    const priceTotalSpan = document.getElementById('price-total');
+    if (qtyInput && priceTotalSpan) {
+        const basePrice = 39;
+        qtyInput.addEventListener('input', () => {
+            let quantity = parseInt(qtyInput.value);
+            if (isNaN(quantity) || quantity < 1) {
+                quantity = 1;
+                qtyInput.value = '1';
+            }
+            priceTotalSpan.textContent = (basePrice * quantity).toFixed(2);
+        });
+    }
+
+    // --- Mobile Nav Toggle ---
+    const nav = document.getElementById('main-nav');
+    const hamburgerMenu = document.querySelector('.hamburger-menu');
+    const mobileNav = document.querySelector('.mobile-nav');
+    if (nav && hamburgerMenu && mobileNav) {
+        hamburgerMenu.addEventListener('click', () => {
+            nav.classList.toggle('menu-open');
+        });
+
+        // Close menu when a link is clicked
+        mobileNav.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                nav.classList.remove('menu-open');
+            }
+        });
+    }
+    
+    // --- Video Player ---
+    const videoPlayer = document.getElementById('video-player');
+    if (videoPlayer) {
+        videoPlayer.addEventListener('click', () => {
+            // Replace with your YouTube video ID
+            const videoId = 'dQw4w9WgXcQ'; 
+            const iframe = document.createElement('iframe');
+            iframe.setAttribute('src', `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`);
+            iframe.setAttribute('frameborder', '0');
+            iframe.setAttribute('allow', 'autoplay; encrypted-media');
+            iframe.setAttribute('allowfullscreen', '');
+            iframe.style.width = '100%';
+            iframe.style.height = '100%';
+            iframe.style.position = 'absolute';
+            iframe.style.top = '0';
+            iframe.style.left = '0';
+            videoPlayer.innerHTML = '';
+            videoPlayer.appendChild(iframe);
+            videoPlayer.style.paddingTop = '56.25%'; // Aspect Ratio 16:9 for responsive video
+            videoPlayer.style.cursor = 'default';
+        }, { once: true }); // Ensure this only runs once
+    }
+
+    // --- Scroll Animations ---
+    const animatedElements = document.querySelectorAll('.scroll-animate, .scroll-animate-left, .scroll-animate-right');
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        animatedElements.forEach(el => {
+            const delay = parseInt(el.style.transitionDelay) || 0;
+            setTimeout(() => {
+                observer.observe(el);
+            }, delay);
+        });
+    } else {
+        // Fallback for older browsers
+        animatedElements.forEach(el => {
+            el.classList.add('visible');
+        });
+    }
+
+    // --- JS Parallax for Hero section ---
+    const hero = document.getElementById('hero-section');
+    if (hero) {
+        window.addEventListener('scroll', () => {
+            const scrollY = window.pageYOffset;
+            // Adjust the 0.4 value to make the effect more or less subtle
+            hero.style.backgroundPosition = `center ${scrollY * 0.4}px`;
+        });
+    }
+
+    // --- Gemini API Integration ---
+    const apiKey = ""; // API Key is handled by the environment, leave blank.
+    const textApiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+    const ttsApiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
+
+    /**
+     * Converts a base64 string to an ArrayBuffer.
+     * @param {string} base64 The base64 string.
+     * @returns {ArrayBuffer} The ArrayBuffer.
+     */
+    function base64ToArrayBuffer(base64) {
+        const binaryString = window.atob(base64);
+        const len = binaryString.length;
+        const bytes = new Uint8Array(len);
+        for (let i = 0; i < len; i++) {
+            bytes[i] = binaryString.charCodeAt(i);
+        }
+        return bytes.buffer;
+    }
+
+    /**
+     * Converts raw PCM audio data to a WAV file Blob.
+     * @param {Int16Array} pcmData The raw PCM data.
+     * @param {number} sampleRate The sample rate of the audio.
+     * @returns {Blob} The WAV audio blob.
+     */
+    function pcmToWav(pcmData, sampleRate) {
+        const numChannels = 1;
+        const bitsPerSample = 16;
+        const blockAlign = (numChannels * bitsPerSample) / 8;
+        const byteRate = sampleRate * blockAlign;
+        const dataSize = pcmData.length * (bitsPerSample / 8);
+        const buffer = new ArrayBuffer(44 + dataSize);
+        const view = new DataView(buffer);
+
+        // RIFF header
+        view.setUint32(0, 0x52494646, false); // "RIFF"
+        view.setUint32(4, 36 + dataSize, true);
+        view.setUint32(8, 0x57415645, false); // "WAVE"
+        // "fmt " sub-chunk
+        view.setUint32(12, 0x666d7420, false); // "fmt "
+        view.setUint32(16, 16, true); // Sub-chunk size
+        view.setUint16(20, 1, true); // Audio format (1 for PCM)
+        view.setUint16(22, numChannels, true);
+        view.setUint32(24, sampleRate, true);
+        view.setUint32(28, byteRate, true);
+        view.setUint16(32, blockAlign, true);
+        view.setUint16(34, bitsPerSample, true);
+        // "data" sub-chunk
+        view.setUint32(36, 0x64617461, false); // "data"
+        view.setUint32(40, dataSize, true);
+
+        // Write PCM data
+        for (let i = 0; i < pcmData.length; i++) {
+            view.setInt16(44 + i * 2, pcmData[i], true);
+        }
+
+        return new Blob([view], { type: 'audio/wav' });
+    }
+
+    /**
+     * A generic function to call the Gemini Text API with exponential backoff.
+     * @param {string} prompt The prompt to send to the API.
+     * @param {HTMLElement} spinner The spinner element to show/hide.
+     * @param {HTMLElement} resultElement The element to display the result in.
+     * @returns {string|null} The generated text or null on failure.
+     */
+    async function callGeminiTextApi(prompt, spinner, resultElement) {
+        spinner.style.display = 'block';
+        resultElement.textContent = '';
+        let retries = 3;
+        let delay = 1000;
+
+        while (retries > 0) {
+            try {
+                const payload = {
+                    contents: [{ parts: [{ text: prompt }] }],
+                };
+
+                const response = await fetch(textApiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) throw new Error(`API Error: ${response.status}`);
+                
+                const result = await response.json();
+                const candidate = result.candidates?.[0];
+
+                if (candidate && candidate.content?.parts?.[0]?.text) {
+                    const text = candidate.content.parts[0].text;
+                    resultElement.textContent = text;
+                    spinner.style.display = 'none';
+                    return text;
+                } else {
+                    throw new Error('Invalid response structure from API.');
+                }
+            } catch (error) {
+                console.error('Error calling Gemini API:', error);
+                retries--;
+                if (retries === 0) {
+                    resultElement.textContent = 'An error occurred. Please try again later.';
+                    spinner.style.display = 'none';
+                    return null;
+                }
+                await new Promise(res => setTimeout(res, delay));
+                delay *= 2;
+            }
+        }
+        return null;
+    }
+    
+    // --- Activity Generator Logic ---
+    const generateActivityBtn = document.getElementById('generate-activity-btn');
+    if (generateActivityBtn) {
+        generateActivityBtn.addEventListener('click', () => {
+            const suppliesContainer = document.getElementById('activity-supplies');
+            const selectedSupplies = Array.from(suppliesContainer.querySelectorAll('input[type="checkbox"]:checked'))
+                                         .map(cb => cb.value);
+
+            if (selectedSupplies.length === 0) {
+                document.getElementById('activity-result').textContent = 'Please select at least one supply!';
+                return;
+            }
+            const prompt = `Act as a friendly and creative preschool teacher. 
+            Create a simple, 3-step creative activity for a 4-year-old using ONLY the following items: ${selectedSupplies.join(', ')}.
+            The activity must be fun, safe, and promote a learning skill like fine motor skills or color recognition.
+            Format the response with a fun title and a short, encouraging description.`;
+            
+            callGeminiTextApi(prompt, document.getElementById('activity-spinner'), document.getElementById('activity-result'));
+        });
+    }
+
+    // --- Story Starter Logic ---
+    const generateStoryBtn = document.getElementById('generate-story-btn');
+    if (generateStoryBtn) {
+        generateStoryBtn.addEventListener('click', async () => {
+            const childName = document.getElementById('story-name').value.trim();
+            const favoriteThing = document.getElementById('story-topic').value.trim();
+            const storyResultEl = document.getElementById('story-result');
+            const audioOutputEl = document.getElementById('audio-output');
+
+            audioOutputEl.style.display = 'none'; // Hide audio controls on new story generation
+            
+            if (!childName || !favoriteThing) {
+                storyResultEl.textContent = "Please enter your child's name and a favorite thing.";
+                return;
+            }
+            const prompt = `Act as a warm and imaginative children's storyteller. 
+            Write a short, magical, two-paragraph story starter for a child named ${childName} whose favorite thing is ${favoriteThing}.
+            The story should be exciting, positive, and end on a cliffhanger or with an open-ended question to encourage the child and parent to continue the story themselves.`;
+
+            const storyText = await callGeminiTextApi(prompt, document.getElementById('story-spinner'), storyResultEl);
+            
+            if(storyText) {
+                audioOutputEl.style.display = 'block'; // Show the read aloud button
+                document.getElementById('audio-player').style.display = 'none'; // Hide player until ready
+            }
+        });
+    }
+
+    // --- Text-to-Speech (TTS) Logic ---
+    const readAloudBtn = document.getElementById('read-aloud-btn');
+    if(readAloudBtn) {
+        readAloudBtn.addEventListener('click', async () => {
+            const storyText = document.getElementById('story-result').textContent;
+            if (!storyText) return;
+
+            const spinner = document.getElementById('audio-spinner');
+            const player = document.getElementById('audio-player');
+            spinner.style.display = 'block';
+            player.style.display = 'none';
+            player.src = '';
+
+            try {
+                const payload = {
+                    contents: [{ parts: [{ text: `Say in a gentle and friendly storyteller voice: ${storyText}` }] }],
+                    generationConfig: { responseModalities: ["AUDIO"] },
+                    model: "gemini-2.5-flash-preview-tts"
+                };
+                
+                const response = await fetch(ttsApiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) throw new Error(`TTS API Error: ${response.status}`);
+                
+                const result = await response.json();
+                const part = result?.candidates?.[0]?.content?.parts?.[0];
+                const audioData = part?.inlineData?.data;
+                const mimeType = part?.inlineData?.mimeType;
+
+                if (audioData && mimeType && mimeType.startsWith("audio/")) {
+                    const sampleRate = parseInt(mimeType.match(/rate=(\d+)/)[1], 10);
+                    const pcmData = base64ToArrayBuffer(audioData);
+                    const pcm16 = new Int16Array(pcmData);
+                    const wavBlob = pcmToWav(pcm16, sampleRate);
+                    const audioUrl = URL.createObjectURL(wavBlob);
+                    
+                    player.src = audioUrl;
+                    player.style.display = 'block';
+                } else {
+                    throw new Error('Invalid audio data in response.');
+                }
+            } catch (error) {
+                console.error("Error generating audio:", error);
+                alert("Sorry, we couldn't generate the audio at this time.");
+            } finally {
+                spinner.style.display = 'none';
+            }
+        });
+    }
+  </script>
+</body>
+</html>
+
